@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Eren Yiğit (rozarpbey@gmail.com)">
+    <title>Gizlilik Politikası - Lazer & Ayna Matrisi</title>
+    <style>
+        :root {
+            --bg: #050812;
+            --card: rgba(15, 23, 42, 0.72);
+            --border: rgba(255, 255, 255, 0.12);
+            --cyan: #00f3ff;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+            background: radial-gradient(circle at 20% 10%, rgba(0, 243, 255, 0.14), transparent 40%),
+                        radial-gradient(circle at 80% 90%, rgba(255, 0, 127, 0.12), transparent 40%),
+                        var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 24px 16px 48px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 28px 24px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        }
+        .topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 1.45rem;
+            color: #ffffff;
+            letter-spacing: 0.02em;
+        }
+        .subtitle {
+            margin: 4px 0 0;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+        .lang-btn {
+            background: rgba(0, 243, 255, 0.12);
+            color: var(--cyan);
+            border: 1px solid rgba(0, 243, 255, 0.35);
+            border-radius: 999px;
+            padding: 7px 14px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .lang-btn:hover { background: rgba(0, 243, 255, 0.22); }
+        h2 {
+            font-size: 1.05rem;
+            color: var(--cyan);
+            margin: 22px 0 8px;
+        }
+        p, li {
+            font-size: 0.94rem;
+            color: #cbd5e1;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 8px 0 12px;
+        }
+        li { margin-bottom: 6px; }
+        a {
+            color: var(--cyan);
+            text-decoration: underline;
+        }
+        .meta {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 0.84rem;
+            color: var(--muted);
+            text-align: center;
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="topbar">
+            <div>
+                <h1 id="pageTitle">Gizlilik Politikası</h1>
+                <p class="subtitle" id="pageSub">Lazer &amp; Ayna Matrisi · Son güncelleme: 19 Aralık 2026</p>
+            </div>
+            <button id="langToggle" class="lang-btn" type="button">EN / TR</button>
+        </div>
+
+        <!-- TÜRKÇE -->
+        <section id="contentTr">
+            <p>
+                Bu Gizlilik Politikası, <strong>Eren Yiğit</strong> tarafından geliştirilen <strong>Lazer &amp; Ayna Matrisi</strong>
+                mobil oyununu kullandığınızda verilerinizin nasıl işlendiğini açıklar. Oyunu kullanarak bu politikayı kabul etmiş olursunuz.
+            </p>
+
+            <h2>1. Topladığımız Veriler ve Yerel Depolama</h2>
+            <p>
+                Geliştiriciye ait harici bir sunucu veya kullanıcı hesap sistemi bulunmamaktadır. Oyun içindeki tüm ilerlemeniz yalnızca
+                kendi cihazınızda (<code>localStorage</code>) yerel olarak saklanır:
+            </p>
+            <ul>
+                <li>Seçtiğiniz takma ad (oyuncu adı)</li>
+                <li>Tamamlanan bölümler, yıldız sayıları, açılan temalar ve kalan ipuçları</li>
+                <li>Blitz modu en yüksek skoru ve günlük ödül/görev tarihleri</li>
+                <li>Ses, müzik, titreşim ve dil tercihleri</li>
+            </ul>
+            <p>Bu bilgiler geliştiriciye gönderilmez ve geliştirici tarafından üçüncü taraflarla paylaşılmaz.</p>
+
+            <h2>2. Reklamlar ve Üçüncü Taraf Hizmetler (Google AdMob)</h2>
+            <p>
+                Oyunda ödüllü reklamlar (ek ipucu veya ek hamle kazanmak için) sunmak amacıyla <strong>Google AdMob</strong> ve
+                gizlilik rıza yönetimi için <strong>Google User Messaging Platform (UMP)</strong> kullanılır.
+                Google, reklamları göstermek, reklam performansını ölçmek ve dolandırıcılığı önlemek için cihaz tanımlayıcıları,
+                IP adresi, uygulama etkileşimleri veya teşhis verileri gibi bilgileri kendi gizlilik politikasına göre işleyebilir.
+            </p>
+            <p>
+                Google'ın verileri nasıl işlediği hakkında ayrıntılı bilgi için:
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a>
+            </p>
+
+            <h2>3. Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre Kullanıcıları</h2>
+            <p>
+                Bu bölgelerdeki kullanıcılara reklam gösterilmeden önce Google UMP üzerinden kişiselleştirilmiş veya kişiselleştirilmemiş
+                reklam tercihleri sorulur. Türkiye ve bu bölgeler dışındaki kullanıcılar için ek bir onay penceresi gösterilmeyebilir.
+            </p>
+
+            <h2>4. Uygulama İzinleri</h2>
+            <p>
+                Lazer &amp; Ayna Matrisi; kamera, mikrofon, rehber, SMS veya hassas konum gibi kişisel cihaz izinlerini talep etmez.
+                Yalnızca reklamların yüklenebilmesi için internet bağlantısı izni kullanılır.
+            </p>
+
+            <h2>5. Çocukların Gizliliği</h2>
+            <p>
+                Uygulama geliştiricisi 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz.
+                Çocuğunuza ait herhangi bir bilginin yanlışlıkla paylaşıldığını düşünüyorsanız bizimle iletişime geçebilirsiniz.
+            </p>
+
+            <h2>6. Verilerin Silinmesi</h2>
+            <p>
+                Oyun verileriniz yalnızca cihazınızda tutulduğu için istediğiniz zaman:
+            </p>
+            <ul>
+                <li>Oyun içi <strong>Ayarlar → Tüm İlerlemeyi Sıfırla</strong> seçeneğiyle,</li>
+                <li>Cihaz ayarlarından uygulamanın verilerini temizleyerek veya oyunu kaldırarak</li>
+            </ul>
+            <p>tüm yerel verilerinizi kalıcı olarak silebilirsiniz.</p>
+
+            <h2>7. Politika Değişiklikleri</h2>
+            <p>
+                Bu politika gerektiğinde güncellenebilir. Güncellemeler bu sayfada yayınlandığı tarihten itibaren geçerli olur.
+            </p>
+
+            <h2>8. İletişim</h2>
+            <p>
+                Gizlilik Politikası ile ilgili soru veya talepleriniz için:
+                <br><strong>Geliştirici:</strong> Eren Yiğit
+                <br><strong>E-posta:</strong> <a href="mailto:rozarpbey@gmail.com">rozarpbey@gmail.com</a>
+            </p>
+        </section>
+
+        <!-- ENGLISH -->
+        <section id="contentEn" class="hidden">
+            <p>
+                This Privacy Policy explains how information is handled when you use the <strong>Laser &amp; Mirror Matrix</strong>
+                (<em>Lazer &amp; Ayna Matrisi</em>) mobile game developed by <strong>Eren Yiğit</strong>. By using the game, you agree to this policy.
+            </p>
+
+            <h2>1. Information We Store Locally</h2>
+            <p>
+                The developer does not operate external user-account servers. All game progress is stored strictly on your device
+                using local storage (<code>localStorage</code>):
+            </p>
+            <ul>
+                <li>Your chosen nickname (player name)</li>
+                <li>Completed levels, earned stars, unlocked themes, and remaining hints</li>
+                <li>Blitz mode high score and daily reward/challenge dates</li>
+                <li>Sound, music, vibration, and language preferences</li>
+            </ul>
+            <p>This data is not transmitted to the developer or shared with third parties by the developer.</p>
+
+            <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+            <p>
+                To serve optional rewarded ads (for extra hints or extra moves), the game uses <strong>Google AdMob</strong> and the
+                <strong>Google User Messaging Platform (UMP)</strong> for consent management. Google may process device identifiers,
+                IP address, app interactions, and diagnostics to provide ads, measure performance, and prevent fraud under its own privacy policy.
+            </p>
+            <p>
+                For more details on how Google handles data, please review the
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+            </p>
+
+            <h2>3. EEA, UK, and Switzerland Users</h2>
+            <p>
+                Before ads are requested for users in the European Economic Area, the United Kingdom, or Switzerland, Google UMP
+                presents a consent form allowing users to choose personalized or non-personalized advertising preferences.
+            </p>
+
+            <h2>4. App Permissions</h2>
+            <p>
+                Laser &amp; Mirror Matrix does not request camera, microphone, contacts, SMS, or precise location permissions.
+                Only standard internet access is used to load ads.
+            </p>
+
+            <h2>5. Children's Privacy</h2>
+            <p>
+                The developer does not knowingly collect personal information from children under 13.
+                If you believe any personal data was provided unintentionally, please contact us.
+            </p>
+
+            <h2>6. Deleting Your Data</h2>
+            <p>Because your game data is stored only on your device, you can permanently delete it anytime by:</p>
+            <ul>
+                <li>Using <strong>Settings → Reset All Progress</strong> inside the game, or</li>
+                <li>Clearing the app's storage in your device settings or uninstalling the game.</li>
+            </ul>
+
+            <h2>7. Changes to This Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. Changes take effect once posted on this page.
+            </p>
+
+            <h2>8. Contact</h2>
+            <p>
+                If you have questions or requests regarding this Privacy Policy:
+                <br><strong>Developer:</strong> Eren Yiğit
+                <br><strong>Email:</strong> <a href="mailto:rozarpbey@gmail.com">rozarpbey@gmail.com</a>
+            </p>
+        </section>
+
+        <footer class="meta">
+            © 2026 Eren Yiğit · Tüm hakları saklıdır / All rights reserved
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            const btn = document.getElementById('langToggle');
+            const tr = document.getElementById('contentTr');
+            const en = document.getElementById('contentEn');
+            const title = document.getElementById('pageTitle');
+            const sub = document.getElementById('pageSub');
+            let isEn = (navigator.language || '').toLowerCase().startsWith('en');
+
+            function render() {
+                if (isEn) {
+                    tr.classList.add('hidden');
+                    en.classList.remove('hidden');
+                    title.textContent = 'Privacy Policy';
+                    sub.textContent = 'Laser & Mirror Matrix · Last updated: December 19, 2026';
+                    btn.textContent = 'TR';
+                    document.documentElement.lang = 'en';
+                } else {
+                    en.classList.add('hidden');
+                    tr.classList.remove('hidden');
+                    title.textContent = 'Gizlilik Politikası';
+                    sub.textContent = 'Lazer & Ayna Matrisi · Son güncelleme: 19 Aralık 2026';
+                    btn.textContent = 'EN';
+                    document.documentElement.lang = 'tr';
+                }
+            }
+            btn.addEventListener('click', () => { isEn = !isEn; render(); });
+            render();
+        })();
+    </script>
+</body>
+</html>
